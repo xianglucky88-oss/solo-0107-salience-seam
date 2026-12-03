@@ -1,0 +1,52 @@
+{
+  "language": "JavaScript",
+  "project_shape": "frontend",
+  "source_extensions": [
+    ".js"
+  ],
+  "runtime": "Node.js 22 + modern browser",
+  "build_command": "npm run build",
+  "testing": "deferred",
+  "workflow_checks": [
+    {
+      "workflow_id": "crop",
+      "command": "npm run check -- crop"
+    },
+    {
+      "workflow_id": "horizontal",
+      "command": "npm run check -- horizontal"
+    },
+    {
+      "workflow_id": "mask",
+      "command": "npm run check -- mask"
+    },
+    {
+      "workflow_id": "blocked",
+      "command": "npm run check -- blocked"
+    },
+    {
+      "workflow_id": "provenance",
+      "command": "npm run check -- provenance"
+    },
+    {
+      "workflow_id": "export",
+      "command": "npm run check -- export"
+    },
+    {
+      "workflow_id": "stroke",
+      "command": "npm run check -- stroke"
+    },
+    {
+      "workflow_id": "limits",
+      "command": "npm run check -- limits"
+    },
+    {
+      "workflow_id": "hidden",
+      "command": "npm run check -- hidden"
+    },
+    {
+      "workflow_id": "stable",
+      "command": "npm run check -- stable"
+    }
+  ]
+}

@@ -1,0 +1,508 @@
+{
+  "name": "留形裁幅",
+  "project_shape": "frontend",
+  "modules": [
+    {
+      "id": "backdrop",
+      "paths": [
+        "domain/backdrop.js"
+      ],
+      "responsibility": "提供 backdrop 所定义的领域计算或数据。",
+      "consumers": [
+        "domain/demo.js"
+      ]
+    },
+    {
+      "id": "brush",
+      "paths": [
+        "domain/brush.js"
+      ],
+      "responsibility": "提供 stroke 所定义的领域计算或数据。",
+      "consumers": [
+        "main.js"
+      ]
+    },
+    {
+      "id": "carve",
+      "paths": [
+        "domain/carve.js"
+      ],
+      "responsibility": "提供 carve 所定义的领域计算或数据。",
+      "consumers": [
+        "domain/plan.js"
+      ]
+    },
+    {
+      "id": "color",
+      "paths": [
+        "domain/color.js"
+      ],
+      "responsibility": "提供 luma 所定义的领域计算或数据。",
+      "consumers": [
+        "domain/energy.js"
+      ]
+    },
+    {
+      "id": "demo",
+      "paths": [
+        "domain/demo.js"
+      ],
+      "responsibility": "提供 demo 所定义的领域计算或数据。",
+      "consumers": [
+        "main.js"
+      ]
+    },
+    {
+      "id": "dimensions",
+      "paths": [
+        "domain/dimensions.js"
+      ],
+      "responsibility": "提供 target 所定义的领域计算或数据。",
+      "consumers": [
+        "domain/plan.js"
+      ]
+    },
+    {
+      "id": "energy",
+      "paths": [
+        "domain/energy.js"
+      ],
+      "responsibility": "提供 energy 所定义的领域计算或数据。",
+      "consumers": [
+        "domain/seam.js"
+      ]
+    },
+    {
+      "id": "mask",
+      "paths": [
+        "domain/mask.js"
+      ],
+      "responsibility": "提供 protection、mark、stamp 所定义的领域计算或数据。",
+      "consumers": [
+        "domain/brush.js",
+        "domain/demo.js",
+        "main.js"
+      ]
+    },
+    {
+      "id": "orient",
+      "paths": [
+        "domain/orient.js"
+      ],
+      "responsibility": "提供 transpose 所定义的领域计算或数据。",
+      "consumers": [
+        "domain/plan.js"
+      ]
+    },
+    {
+      "id": "plan",
+      "paths": [
+        "domain/plan.js"
+      ],
+      "responsibility": "提供 plan 所定义的领域计算或数据。",
+      "consumers": [
+        "main.js"
+      ]
+    },
+    {
+      "id": "probe",
+      "paths": [
+        "domain/probe.js"
+      ],
+      "responsibility": "提供 probe 所定义的领域计算或数据。",
+      "consumers": [
+        "ui/readback.js"
+      ]
+    },
+    {
+      "id": "provenance",
+      "paths": [
+        "domain/provenance.js"
+      ],
+      "responsibility": "提供 originMap、sourceXY 所定义的领域计算或数据。",
+      "consumers": [
+        "domain/plan.js",
+        "domain/probe.js",
+        "domain/report.js"
+      ]
+    },
+    {
+      "id": "raster",
+      "paths": [
+        "domain/raster.js"
+      ],
+      "responsibility": "提供 raster、pixel、put 所定义的领域计算或数据。",
+      "consumers": [
+        "domain/demo.js",
+        "domain/orient.js",
+        "domain/remove.js",
+        "ui/overlay.js"
+      ]
+    },
+    {
+      "id": "remove",
+      "paths": [
+        "domain/remove.js"
+      ],
+      "responsibility": "提供 remove 所定义的领域计算或数据。",
+      "consumers": [
+        "domain/carve.js"
+      ]
+    },
+    {
+      "id": "report",
+      "paths": [
+        "domain/report.js"
+      ],
+      "responsibility": "提供 report 所定义的领域计算或数据。",
+      "consumers": [
+        "ui/exports.js"
+      ]
+    },
+    {
+      "id": "route",
+      "paths": [
+        "domain/route.js"
+      ],
+      "responsibility": "提供 predecessors、least 所定义的领域计算或数据。",
+      "consumers": [
+        "domain/seam.js"
+      ]
+    },
+    {
+      "id": "seam",
+      "paths": [
+        "domain/seam.js"
+      ],
+      "responsibility": "提供 seam 所定义的领域计算或数据。",
+      "consumers": [
+        "domain/carve.js"
+      ]
+    },
+    {
+      "id": "trace",
+      "paths": [
+        "domain/trace.js"
+      ],
+      "responsibility": "提供 trace 所定义的领域计算或数据。",
+      "consumers": [
+        "domain/seam.js"
+      ]
+    },
+    {
+      "id": "main",
+      "paths": [
+        "main.js"
+      ],
+      "responsibility": "接收页面交互并串接当前项目状态与领域工作流。",
+      "consumers": []
+    },
+    {
+      "id": "ui-brush-control",
+      "paths": [
+        "ui/brush-control.js"
+      ],
+      "responsibility": "提供 bindBrush 所定义的页面交互或文件交付。",
+      "consumers": [
+        "main.js"
+      ]
+    },
+    {
+      "id": "ui-elements",
+      "paths": [
+        "ui/elements.js"
+      ],
+      "responsibility": "提供 element、definitionList 所定义的页面交互或文件交付。",
+      "consumers": [
+        "ui/readback.js"
+      ]
+    },
+    {
+      "id": "ui-exports",
+      "paths": [
+        "ui/exports.js"
+      ],
+      "responsibility": "提供 writeMap 所定义的页面交互或文件交付。",
+      "consumers": [
+        "main.js"
+      ]
+    },
+    {
+      "id": "ui-notice",
+      "paths": [
+        "ui/notice.js"
+      ],
+      "responsibility": "提供 show、handle 所定义的页面交互或文件交付。",
+      "consumers": [
+        "main.js"
+      ]
+    },
+    {
+      "id": "ui-numbers",
+      "paths": [
+        "ui/numbers.js"
+      ],
+      "responsibility": "提供 bounded 所定义的页面交互或文件交付。",
+      "consumers": [
+        "ui/parameters.js"
+      ]
+    },
+    {
+      "id": "ui-overlay",
+      "paths": [
+        "ui/overlay.js"
+      ],
+      "responsibility": "提供 drawInput 所定义的页面交互或文件交付。",
+      "consumers": [
+        "main.js"
+      ]
+    },
+    {
+      "id": "ui-parameters",
+      "paths": [
+        "ui/parameters.js"
+      ],
+      "responsibility": "提供 parameters 所定义的页面交互或文件交付。",
+      "consumers": [
+        "main.js"
+      ]
+    },
+    {
+      "id": "ui-pointer",
+      "paths": [
+        "ui/pointer.js"
+      ],
+      "responsibility": "提供 pixel 所定义的页面交互或文件交付。",
+      "consumers": [
+        "main.js",
+        "ui/brush-control.js"
+      ]
+    },
+    {
+      "id": "ui-raster-io",
+      "paths": [
+        "ui/raster-io.js"
+      ],
+      "responsibility": "提供 openImage、paint、saveImage 所定义的页面交互或文件交付。",
+      "consumers": [
+        "main.js",
+        "ui/overlay.js"
+      ]
+    },
+    {
+      "id": "ui-readback",
+      "paths": [
+        "ui/readback.js"
+      ],
+      "responsibility": "提供 readback 所定义的页面交互或文件交付。",
+      "consumers": [
+        "main.js"
+      ]
+    },
+    {
+      "id": "ui-save",
+      "paths": [
+        "ui/save.js"
+      ],
+      "responsibility": "提供 save、saveJson 所定义的页面交互或文件交付。",
+      "consumers": [
+        "ui/exports.js",
+        "ui/raster-io.js"
+      ]
+    }
+  ],
+  "workflows": [
+    {
+      "id": "crop",
+      "name": "宽度裁幅",
+      "entry": "main.js",
+      "module_ids": [
+        "plan",
+        "carve",
+        "seam",
+        "remove"
+      ],
+      "steps": [
+        "沿当前图求最小代价路径，逐次缩窄到目标。",
+        "高度保持，删除条数和宽度变化一致。"
+      ],
+      "success": "高度保持，删除条数和宽度变化一致。",
+      "failure": "在流程校验中发现相同输入的实际产物与约定的读数或裁决出现偏差。",
+      "verification": "npm run check -- crop"
+    },
+    {
+      "id": "horizontal",
+      "name": "高度裁幅",
+      "entry": "main.js",
+      "module_ids": [
+        "plan",
+        "orient",
+        "carve",
+        "remove"
+      ],
+      "steps": [
+        "转置图像、保护和来源，再用同一算法删除，最后还原。",
+        "只调高度时输出宽度与原图一致。"
+      ],
+      "success": "只调高度时输出宽度与原图一致。",
+      "failure": "在流程校验中发现相同输入的实际产物与约定的读数或裁决出现偏差。",
+      "verification": "npm run check -- horizontal"
+    },
+    {
+      "id": "mask",
+      "name": "保护内容",
+      "entry": "main.js",
+      "module_ids": [
+        "plan",
+        "carve",
+        "seam",
+        "mask"
+      ],
+      "steps": [
+        "把笔迹转换为路径禁区，再沿剩余区域挑选最短路。",
+        "保留被标记的原像素。"
+      ],
+      "success": "保留被标记的原像素。",
+      "failure": "在流程校验中发现相同输入的实际产物与约定的读数或裁决出现偏差。",
+      "verification": "npm run check -- mask"
+    },
+    {
+      "id": "blocked",
+      "name": "受保护的裁幅边界",
+      "entry": "main.js",
+      "module_ids": [
+        "plan",
+        "carve",
+        "route",
+        "seam"
+      ],
+      "steps": [
+        "寻找合法接续，失败时停止并报告当前尺寸。",
+        "整行受保护时退出，报告部分完成或零删除。"
+      ],
+      "success": "整行受保护时退出，报告部分完成或零删除。",
+      "failure": "在流程校验中发现相同输入的实际产物与约定的读数或裁决出现偏差。",
+      "verification": "npm run check -- blocked"
+    },
+    {
+      "id": "provenance",
+      "name": "查看源像素",
+      "entry": "main.js",
+      "module_ids": [
+        "plan",
+        "remove",
+        "provenance",
+        "ui-readback"
+      ],
+      "steps": [
+        "删除时同步缩减来源索引，对结果像素执行回查。",
+        "读数能定位到输出像素的原始坐标。"
+      ],
+      "success": "读数能定位到输出像素的原始坐标。",
+      "failure": "在流程校验中发现相同输入的实际产物与约定的读数或裁决出现偏差。",
+      "verification": "npm run check -- provenance"
+    },
+    {
+      "id": "export",
+      "name": "裁幅来源报告",
+      "entry": "main.js",
+      "module_ids": [
+        "plan",
+        "trace",
+        "report",
+        "provenance"
+      ],
+      "steps": [
+        "将实际尺寸、删除路径与输出来源一起序列化。",
+        "报告保留足以重建位置对应关系的数据。"
+      ],
+      "success": "报告保留足以重建位置对应关系的数据。",
+      "failure": "在流程校验中发现相同输入的实际产物与约定的读数或裁决出现偏差。",
+      "verification": "npm run check -- export"
+    },
+    {
+      "id": "stroke",
+      "name": "连续笔画",
+      "entry": "main.js",
+      "module_ids": [
+        "brush",
+        "mask",
+        "ui-overlay"
+      ],
+      "steps": [
+        "将连续指针样本连成笔迹，以半径应用到保护图后渲染。",
+        "长笔画的两个样点中间不会遗漏保护区。"
+      ],
+      "success": "长笔画的两个样点中间不会遗漏保护区。",
+      "failure": "在流程校验中发现相同输入的实际产物与约定的读数或裁决出现偏差。",
+      "verification": "npm run check -- stroke"
+    },
+    {
+      "id": "limits",
+      "name": "拒绝非法尺寸",
+      "entry": "main.js",
+      "module_ids": [
+        "plan",
+        "dimensions",
+        "raster"
+      ],
+      "steps": [
+        "在路径计算前验证目标宽高和输入边界。",
+        "扩大图像或过小尺寸被拒绝。"
+      ],
+      "success": "扩大图像或过小尺寸被拒绝。",
+      "failure": "在流程校验中发现相同输入的实际产物与约定的读数或裁决出现偏差。",
+      "verification": "npm run check -- limits"
+    },
+    {
+      "id": "hidden",
+      "name": "透明数据影响",
+      "entry": "main.js",
+      "module_ids": [
+        "energy",
+        "color",
+        "raster",
+        "seam"
+      ],
+      "steps": [
+        "先按透明度读出参与能量的颜色，再组合梯度。",
+        "完全透明像素的 RGB 残值不影响路径。"
+      ],
+      "success": "完全透明像素的 RGB 残值不影响路径。",
+      "failure": "在流程校验中发现相同输入的实际产物与约定的读数或裁决出现偏差。",
+      "verification": "npm run check -- hidden"
+    },
+    {
+      "id": "stable",
+      "name": "确定性寻缝",
+      "entry": "main.js",
+      "module_ids": [
+        "plan",
+        "carve",
+        "route",
+        "trace"
+      ],
+      "steps": [
+        "对相同输入和保护图重复发起裁幅，以固定顺序打破平局。",
+        "多次计算可重建同样的删除记录。"
+      ],
+      "success": "多次计算可重建同样的删除记录。",
+      "failure": "在流程校验中发现相同输入的实际产物与约定的读数或裁决出现偏差。",
+      "verification": "npm run check -- stable"
+    }
+  ],
+  "complexity": {
+    "mechanisms": [
+      "宽度裁幅",
+      "高度裁幅",
+      "保护内容",
+      "受保护的裁幅边界",
+      "查看源像素",
+      "裁幅来源报告",
+      "连续笔画",
+      "拒绝非法尺寸",
+      "透明数据影响",
+      "确定性寻缝"
+    ]
+  }
+}
