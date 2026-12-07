@@ -1,0 +1,61 @@
+{
+  "status": "ok",
+  "grid": [
+    15,
+    8
+  ],
+  "exposedCount": 10,
+  "decision": {
+    "format": "stereo-line-choice/1",
+    "pathLeft": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "pathRight": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "lexSequence": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "costLeft": 3.072200059890747,
+    "costRight": 4.216599941253662,
+    "costTotal": 7.288800001144409
+  },
+  "inputs": {
+    "left": "/workspace/examples/stereo-job/left.png",
+    "right": "/workspace/examples/stereo-job/right.png",
+    "order": "/workspace/examples/stereo-job/order.json",
+    "maskLeft": "/workspace/examples/stereo-job/left-mask.png",
+    "maskRight": "/workspace/examples/stereo-job/right-mask.png",
+    "old": "/workspace/examples/stereo-job/middle-old.png"
+  },
+  "at": "2026-12-07T06:46:49.505Z"
+}

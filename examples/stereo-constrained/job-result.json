@@ -1,0 +1,61 @@
+{
+  "status": "ok",
+  "grid": [
+    15,
+    8
+  ],
+  "exposedCount": 10,
+  "decision": {
+    "format": "stereo-line-choice/1",
+    "pathLeft": [
+      10,
+      9,
+      8,
+      9,
+      10,
+      10,
+      9,
+      8
+    ],
+    "pathRight": [
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15
+    ],
+    "lexSequence": [
+      10,
+      15,
+      9,
+      15,
+      8,
+      15,
+      9,
+      15,
+      10,
+      15,
+      10,
+      15,
+      9,
+      15,
+      8,
+      15
+    ],
+    "costLeft": 8.14439982175827,
+    "costRight": 57.41300022602081,
+    "costTotal": 65.55740004777908
+  },
+  "inputs": {
+    "left": "/workspace/examples/stereo-constrained/left.png",
+    "right": "/workspace/examples/stereo-constrained/right.png",
+    "order": "/workspace/examples/stereo-constrained/order.json",
+    "maskLeft": "/workspace/examples/stereo-constrained/left-mask.png",
+    "maskRight": "/workspace/examples/stereo-constrained/right-mask.png",
+    "old": "/workspace/examples/stereo-constrained/middle-old.png"
+  },
+  "at": "2026-12-07T06:40:29.842Z"
+}

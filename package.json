@@ -9,6 +9,9 @@
   "scripts": {
     "build": "node tools/build.js",
     "start": "node tools/serve.js",
-    "check": "node tools/workflow.js"
+    "check": "node tools/workflow.js",
+    "check:stereo": "node tools/stereo-check.js",
+    "stereo:demo": "node tools/stereo-demo.js",
+    "stereo:job": "node tools/stereo-job.js"
   }
 }

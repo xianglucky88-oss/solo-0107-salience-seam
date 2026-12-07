@@ -1,0 +1,522 @@
+{
+  "format": "stereo-middle-provenance/1",
+  "status": "ok",
+  "grid": [
+    15,
+    8
+  ],
+  "pairCount": 11,
+  "exposedCount": 10,
+  "cells": {
+    "7,0": {
+      "cell": [
+        7,
+        0
+      ],
+      "pairIndex": 0,
+      "pairingOrder": 0,
+      "pinned": false,
+      "disparity": {
+        "original": 0,
+        "finished": 0
+      },
+      "left": {
+        "original": [
+          8,
+          0
+        ],
+        "finished": [
+          7,
+          0
+        ],
+        "rgba": [
+          175,
+          186,
+          175,
+          255
+        ]
+      },
+      "right": {
+        "original": [
+          8,
+          0
+        ],
+        "finished": [
+          7,
+          0
+        ],
+        "rgba": [
+          38,
+          46,
+          58,
+          255
+        ]
+      },
+      "color": [
+        130,
+        139,
+        133,
+        255
+      ]
+    },
+    "3,1": {
+      "cell": [
+        3,
+        1
+      ],
+      "pairIndex": 1,
+      "pairingOrder": 1,
+      "pinned": true,
+      "disparity": {
+        "original": -2,
+        "finished": -2
+      },
+      "left": {
+        "original": [
+          3,
+          1
+        ],
+        "finished": [
+          2,
+          1
+        ],
+        "rgba": [
+          214,
+          86,
+          72,
+          255
+        ]
+      },
+      "right": {
+        "original": [
+          5,
+          1
+        ],
+        "finished": [
+          4,
+          1
+        ],
+        "rgba": [
+          200,
+          70,
+          90,
+          255
+        ]
+      },
+      "color": [
+        207,
+        78,
+        82,
+        255
+      ]
+    },
+    "7,2": {
+      "cell": [
+        7,
+        2
+      ],
+      "pairIndex": 4,
+      "pairingOrder": 4,
+      "pinned": false,
+      "disparity": {
+        "original": 7,
+        "finished": 7
+      },
+      "left": {
+        "original": [
+          12,
+          2
+        ],
+        "finished": [
+          11,
+          2
+        ],
+        "rgba": [
+          230,
+          190,
+          60,
+          255
+        ]
+      },
+      "right": {
+        "original": [
+          5,
+          2
+        ],
+        "finished": [
+          4,
+          2
+        ],
+        "rgba": [
+          240,
+          200,
+          80,
+          255
+        ]
+      },
+      "color": [
+        235,
+        195,
+        71,
+        255
+      ]
+    },
+    "8,2": {
+      "cell": [
+        8,
+        2
+      ],
+      "pairIndex": 3,
+      "pairingOrder": 3,
+      "pinned": false,
+      "disparity": {
+        "original": 4,
+        "finished": 4
+      },
+      "left": {
+        "original": [
+          11,
+          2
+        ],
+        "finished": [
+          10,
+          2
+        ],
+        "rgba": [
+          72,
+          150,
+          214,
+          255
+        ]
+      },
+      "right": {
+        "original": [
+          7,
+          2
+        ],
+        "finished": [
+          6,
+          2
+        ],
+        "rgba": [
+          80,
+          160,
+          220,
+          255
+        ]
+      },
+      "color": [
+        76,
+        155,
+        217,
+        255
+      ]
+    },
+    "6,3": {
+      "cell": [
+        6,
+        3
+      ],
+      "pairIndex": 5,
+      "pairingOrder": 5,
+      "pinned": true,
+      "disparity": {
+        "original": -10,
+        "finished": -10
+      },
+      "left": {
+        "original": [
+          2,
+          3
+        ],
+        "finished": [
+          1,
+          3
+        ],
+        "rgba": [
+          150,
+          90,
+          200,
+          255
+        ]
+      },
+      "right": {
+        "original": [
+          12,
+          3
+        ],
+        "finished": [
+          11,
+          3
+        ],
+        "rgba": [
+          160,
+          100,
+          210,
+          255
+        ]
+      },
+      "color": [
+        155,
+        95,
+        205,
+        255
+      ]
+    },
+    "7,4": {
+      "cell": [
+        7,
+        4
+      ],
+      "pairIndex": 6,
+      "pairingOrder": 6,
+      "pinned": false,
+      "disparity": {
+        "original": -2,
+        "finished": -2
+      },
+      "left": {
+        "original": [
+          7,
+          4
+        ],
+        "finished": [
+          6,
+          4
+        ],
+        "rgba": [
+          90,
+          200,
+          140,
+          255
+        ]
+      },
+      "right": {
+        "original": [
+          9,
+          4
+        ],
+        "finished": [
+          8,
+          4
+        ],
+        "rgba": [
+          100,
+          210,
+          150,
+          255
+        ]
+      },
+      "color": [
+        95,
+        205,
+        145,
+        255
+      ]
+    },
+    "8,4": {
+      "cell": [
+        8,
+        4
+      ],
+      "pairIndex": 7,
+      "pairingOrder": 7,
+      "pinned": false,
+      "disparity": {
+        "original": -2,
+        "finished": -2
+      },
+      "left": {
+        "original": [
+          8,
+          4
+        ],
+        "finished": [
+          7,
+          4
+        ],
+        "rgba": [
+          90,
+          200,
+          140,
+          255
+        ]
+      },
+      "right": {
+        "original": [
+          10,
+          4
+        ],
+        "finished": [
+          9,
+          4
+        ],
+        "rgba": [
+          100,
+          210,
+          150,
+          255
+        ]
+      },
+      "color": [
+        95,
+        205,
+        145,
+        255
+      ]
+    },
+    "7,5": {
+      "cell": [
+        7,
+        5
+      ],
+      "pairIndex": 8,
+      "pairingOrder": 8,
+      "pinned": false,
+      "disparity": {
+        "original": 12,
+        "finished": 12
+      },
+      "left": {
+        "original": [
+          14,
+          5
+        ],
+        "finished": [
+          13,
+          5
+        ],
+        "rgba": [
+          220,
+          120,
+          180,
+          255
+        ]
+      },
+      "right": {
+        "original": [
+          2,
+          5
+        ],
+        "finished": [
+          1,
+          5
+        ],
+        "rgba": [
+          230,
+          130,
+          190,
+          255
+        ]
+      },
+      "color": [
+        225,
+        125,
+        185,
+        255
+      ]
+    },
+    "5,6": {
+      "cell": [
+        5,
+        6
+      ],
+      "pairIndex": 9,
+      "pairingOrder": 9,
+      "pinned": true,
+      "disparity": {
+        "original": 0,
+        "finished": 0
+      },
+      "left": {
+        "original": [
+          6,
+          6
+        ],
+        "finished": [
+          5,
+          6
+        ],
+        "rgba": [
+          60,
+          180,
+          190,
+          255
+        ]
+      },
+      "right": {
+        "original": [
+          6,
+          6
+        ],
+        "finished": [
+          5,
+          6
+        ],
+        "rgba": [
+          70,
+          190,
+          200,
+          255
+        ]
+      },
+      "color": [
+        65,
+        185,
+        195,
+        255
+      ]
+    },
+    "12,7": {
+      "cell": [
+        12,
+        7
+      ],
+      "pairIndex": 10,
+      "pairingOrder": 10,
+      "pinned": false,
+      "disparity": {
+        "original": 0,
+        "finished": 0
+      },
+      "left": {
+        "original": [
+          13,
+          7
+        ],
+        "finished": [
+          12,
+          7
+        ],
+        "rgba": [
+          200,
+          120,
+          60,
+          255
+        ]
+      },
+      "right": {
+        "original": [
+          13,
+          7
+        ],
+        "finished": [
+          12,
+          7
+        ],
+        "rgba": [
+          210,
+          130,
+          70,
+          255
+        ]
+      },
+      "color": [
+        205,
+        125,
+        65,
+        255
+      ]
+    }
+  }
+}

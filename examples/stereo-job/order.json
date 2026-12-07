@@ -1,0 +1,95 @@
+{
+  "format": "stereo-workorder/1",
+  "width": 15,
+  "height": 8,
+  "pairs": [
+    {
+      "y": 0,
+      "left": 8,
+      "right": 8
+    },
+    {
+      "y": 1,
+      "left": 3,
+      "right": 5,
+      "pin": true
+    },
+    {
+      "y": 2,
+      "left": 10,
+      "right": 6
+    },
+    {
+      "y": 2,
+      "left": 11,
+      "right": 7
+    },
+    {
+      "y": 2,
+      "left": 12,
+      "right": 5
+    },
+    {
+      "y": 3,
+      "left": 2,
+      "right": 12,
+      "pin": true
+    },
+    {
+      "y": 4,
+      "left": 7,
+      "right": 9
+    },
+    {
+      "y": 4,
+      "left": 8,
+      "right": 10
+    },
+    {
+      "y": 5,
+      "left": 14,
+      "right": 2
+    },
+    {
+      "y": 6,
+      "left": 6,
+      "right": 6,
+      "pin": true
+    },
+    {
+      "y": 7,
+      "left": 13,
+      "right": 13
+    }
+  ],
+  "required": [
+    {
+      "pair": 1,
+      "cell": [
+        3,
+        1
+      ]
+    },
+    {
+      "pair": 4,
+      "cell": [
+        7,
+        2
+      ]
+    },
+    {
+      "pair": 3,
+      "cell": [
+        8,
+        2
+      ]
+    },
+    {
+      "pair": 9,
+      "cell": [
+        5,
+        6
+      ]
+    }
+  ]
+}

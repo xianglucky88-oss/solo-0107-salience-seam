@@ -16,3 +16,14 @@ npm start
 载入内置样图或本地图像，拖动原图画保护笔迹，填更小的宽高并开始裁幅。点击结果追溯原图位置，导出 PNG 和来源报告。
 
 运行 `npm run check` 可执行内置样例的 10 个主流程检查。
+
+## 左右眼成对裁线交中稿（STEREO）
+
+在原裁幅规则上实现双眼稿各选一条受工单配对约束的竖线、合成中稿并回查原坐标的流水线。
+规则细节、工单 JSON 契约与运行方式见 [STEREO_TASK.md](./STEREO_TASK.md)。
+
+```sh
+npm run check -- stereo      # 200 例随机暴力预言机对拍 + CLI/回退检查
+npm run stereo:demo          # 生成 examples/stereo-job 自造工单
+node tools/stereo-job.js examples/stereo-job
+```

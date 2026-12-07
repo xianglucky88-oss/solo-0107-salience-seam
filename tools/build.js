@@ -3,7 +3,7 @@ import {resolve, dirname} from 'node:path';
 import {spawnSync} from 'node:child_process';
 
 const assets = ['index.html', 'style.css', 'main.js', 'domain', 'ui'];
-const pending = ['main.js'];
+const pending = ['main.js', 'tools/stereo-job.js'];
 const reachable = new Set();
 while (pending.length) {
   const path = resolve(pending.pop());
