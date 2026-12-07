@@ -1,0 +1,409 @@
+{
+  "task": "用周期底纹原样扩宽海报，保留章印与套印位置",
+  "format": "periodic-expansion-submission/1",
+  "status": "delivered",
+  "generatedAt": "2026-12-07T06:45:38.250Z",
+  "workOrder": {
+    "path": "task/workorder.json",
+    "poster": "task/poster.png",
+    "period": 8,
+    "sites": 2,
+    "sourceSize": [
+      64,
+      32
+    ],
+    "phaseConvention": "zero-based col mod period"
+  },
+  "result": {
+    "outputSize": [
+      80,
+      32
+    ],
+    "objective": 396,
+    "objectiveMeaning": "sum over 2 new seams per insertion x K x H x 4 premultiplied channels of |measured abs diff - phase target|",
+    "insertionCount": 64,
+    "seamEdgeCount": 128,
+    "tieBreak": "lexicographic",
+    "choicesByRow": [
+      [
+        5,
+        33
+      ],
+      [
+        4,
+        34
+      ],
+      [
+        3,
+        33
+      ],
+      [
+        3,
+        33
+      ],
+      [
+        3,
+        33
+      ],
+      [
+        3,
+        32
+      ],
+      [
+        4,
+        32
+      ],
+      [
+        3,
+        32
+      ],
+      [
+        2,
+        33
+      ],
+      [
+        3,
+        32
+      ],
+      [
+        3,
+        32
+      ],
+      [
+        2,
+        33
+      ],
+      [
+        3,
+        32
+      ],
+      [
+        3,
+        33
+      ],
+      [
+        3,
+        34
+      ],
+      [
+        3,
+        34
+      ],
+      [
+        3,
+        35
+      ],
+      [
+        4,
+        35
+      ],
+      [
+        5,
+        34
+      ],
+      [
+        4,
+        33
+      ],
+      [
+        4,
+        32
+      ],
+      [
+        4,
+        32
+      ],
+      [
+        4,
+        32
+      ],
+      [
+        4,
+        31
+      ],
+      [
+        5,
+        31
+      ],
+      [
+        5,
+        30
+      ],
+      [
+        6,
+        30
+      ],
+      [
+        6,
+        31
+      ],
+      [
+        6,
+        31
+      ],
+      [
+        5,
+        31
+      ],
+      [
+        4,
+        31
+      ],
+      [
+        4,
+        30
+      ]
+    ],
+    "rowCosts": [
+      12,
+      15,
+      11,
+      11,
+      10,
+      17,
+      11,
+      14,
+      14,
+      15,
+      14,
+      14,
+      14,
+      12,
+      14,
+      15,
+      7,
+      14,
+      13,
+      15,
+      9,
+      14,
+      12,
+      7,
+      12,
+      14,
+      9,
+      10,
+      9,
+      15,
+      10,
+      13
+    ],
+    "overprintBindings": [
+      {
+        "id": "OP-1",
+        "kind": "bound",
+        "originalId": 206,
+        "source": [
+          14,
+          3
+        ],
+        "row": 3,
+        "finished": [
+          22,
+          3
+        ],
+        "range": [
+          22,
+          22
+        ],
+        "locked": 22,
+        "satisfies": true,
+        "identity": "orig#206@(14,3)"
+      },
+      {
+        "id": "OP-2",
+        "kind": "bound",
+        "originalId": 1556,
+        "source": [
+          20,
+          24
+        ],
+        "row": 24,
+        "finished": [
+          28,
+          24
+        ],
+        "range": [
+          26,
+          30
+        ],
+        "locked": null,
+        "satisfies": true,
+        "identity": "orig#1556@(20,24)"
+      },
+      {
+        "id": "OP-3",
+        "kind": "bound",
+        "originalId": 798,
+        "source": [
+          30,
+          12
+        ],
+        "row": 12,
+        "finished": [
+          38,
+          12
+        ],
+        "range": [
+          38,
+          38
+        ],
+        "locked": 38,
+        "satisfies": true,
+        "identity": "orig#798@(30,12)"
+      },
+      {
+        "id": "OP-4",
+        "kind": "bound",
+        "originalId": 1786,
+        "source": [
+          58,
+          27
+        ],
+        "row": 27,
+        "finished": [
+          74,
+          27
+        ],
+        "range": [
+          72,
+          76
+        ],
+        "locked": null,
+        "satisfies": true,
+        "identity": "orig#1786@(58,27)"
+      },
+      {
+        "id": "OP-5",
+        "kind": "new",
+        "satisfies": true,
+        "originalId": 1981,
+        "source": [
+          61,
+          30
+        ],
+        "row": 30,
+        "finished": [
+          77,
+          30
+        ],
+        "range": [
+          76,
+          79
+        ],
+        "locked": null,
+        "identity": "orig#1981@(61,30)",
+        "selection": "nearest-range-center-row-major-tie"
+      }
+    ]
+  },
+  "verification": {
+    "ok": true,
+    "objectiveRecomputed": 396,
+    "optimalObjectiveByReSolve": 396,
+    "checks": [
+      {
+        "name": "choices-shape",
+        "ok": true,
+        "detail": "rows=32, K=2"
+      },
+      {
+        "name": "rebuild",
+        "ok": true,
+        "detail": "rebuilt=80×32"
+      },
+      {
+        "name": "png-dimensions",
+        "ok": true,
+        "detail": "png=80×32, expected=80×32"
+      },
+      {
+        "name": "png-pixels-match-rebuild",
+        "ok": true,
+        "detail": "channel mismatches=0"
+      },
+      {
+        "name": "mapping-consistent",
+        "ok": true,
+        "detail": "solution.mapping matches rebuilt provenance"
+      },
+      {
+        "name": "originals-once-in-order",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "copy-fidelity-and-identity",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "source-segment-hard-constraints",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "adjacent-row-first-column-delta<=1",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "seam-phase-and-tolerance",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "objective-recomputed",
+        "ok": true,
+        "detail": "recomputed=396.000000 delivered=396"
+      },
+      {
+        "name": "seam-count",
+        "ok": true,
+        "detail": "seams=128 expected=128"
+      },
+      {
+        "name": "overprint-bindings",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "seal-preserved",
+        "ok": true,
+        "detail": "章印区域原格全部保留且像素不变"
+      },
+      {
+        "name": "optimal-objective",
+        "ok": true,
+        "detail": "optimal=396.000000 delivered=396"
+      }
+    ]
+  },
+  "artifacts": {
+    "posterPng": "deliver/poster-expanded.png",
+    "solutionJson": "deliver/solution.json",
+    "provenanceJson": "deliver/provenance.json",
+    "verificationJson": "deliver/verification.json",
+    "reportMd": "deliver/交付报告.md",
+    "seamOverlayPng": "deliver/seams-overlay.png",
+    "previewPng": "deliver/expanded-preview.png",
+    "deliveryDoc": "DELIVERY.md"
+  },
+  "query": {
+    "finishedCell": "node tools/expand-poster.js query deliver/solution.json <x> <y>",
+    "originalIdentity": "node tools/expand-poster.js origin deliver/provenance.json <y*W+x>"
+  },
+  "infeasibleWithdrawalDemo": {
+    "workOrder": "task-infeasible/workorder.json",
+    "record": "deliver-withdrawn/WITHDRAWN.json",
+    "status": "withdrawn",
+    "cliExitCode": 2
+  },
+  "reproduce": [
+    "node tools/make-task-instance.js",
+    "node tools/expand-poster.js solve task/workorder.json --out deliver",
+    "node tools/expand-poster.js verify task/workorder.json deliver/solution.json",
+    "node tools/make-overlay.js",
+    "node tools/check-expand.js"
+  ]
+}

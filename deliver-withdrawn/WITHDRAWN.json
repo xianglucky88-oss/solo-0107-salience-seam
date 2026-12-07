@@ -1,0 +1,51 @@
+{
+  "status": "withdrawn",
+  "reason": "无解：按工单全部硬约束与容差未找到合格件，撤下交件。",
+  "workorder": "/workspace/task-infeasible/workorder.json",
+  "reasons": [
+    "第 0 行无合格的 1 段有序源段组合（单段候选 2；拒绝计数 域=0 禁笔=0 右底纹=0 接边相位容差=0；该行套印约束 1 点）。"
+  ],
+  "diagnostics": [
+    {
+      "row": 0,
+      "candidateCount": 2,
+      "reject": {
+        "domain": 0,
+        "forbidden": 0,
+        "shadingRight": 0,
+        "colorGate": 0
+      }
+    },
+    {
+      "row": 1,
+      "candidateCount": 2,
+      "reject": {
+        "domain": 0,
+        "forbidden": 0,
+        "shadingRight": 0,
+        "colorGate": 0
+      }
+    },
+    {
+      "row": 2,
+      "candidateCount": 2,
+      "reject": {
+        "domain": 0,
+        "forbidden": 0,
+        "shadingRight": 0,
+        "colorGate": 0
+      }
+    },
+    {
+      "row": 3,
+      "candidateCount": 2,
+      "reject": {
+        "domain": 0,
+        "forbidden": 0,
+        "shadingRight": 0,
+        "colorGate": 0
+      }
+    }
+  ],
+  "withdrawnAt": "2026-12-07T06:45:38.240Z"
+}

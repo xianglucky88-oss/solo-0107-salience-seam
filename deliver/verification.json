@@ -1,0 +1,83 @@
+{
+  "ok": true,
+  "checks": [
+    {
+      "name": "choices-shape",
+      "ok": true,
+      "detail": "rows=32, K=2"
+    },
+    {
+      "name": "rebuild",
+      "ok": true,
+      "detail": "rebuilt=80×32"
+    },
+    {
+      "name": "png-dimensions",
+      "ok": true,
+      "detail": "png=80×32, expected=80×32"
+    },
+    {
+      "name": "png-pixels-match-rebuild",
+      "ok": true,
+      "detail": "channel mismatches=0"
+    },
+    {
+      "name": "mapping-consistent",
+      "ok": true,
+      "detail": "solution.mapping matches rebuilt provenance"
+    },
+    {
+      "name": "originals-once-in-order",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "copy-fidelity-and-identity",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "source-segment-hard-constraints",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "adjacent-row-first-column-delta<=1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "seam-phase-and-tolerance",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "objective-recomputed",
+      "ok": true,
+      "detail": "recomputed=396.000000 delivered=396"
+    },
+    {
+      "name": "seam-count",
+      "ok": true,
+      "detail": "seams=128 expected=128"
+    },
+    {
+      "name": "overprint-bindings",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "seal-preserved",
+      "ok": true,
+      "detail": "章印区域原格全部保留且像素不变"
+    },
+    {
+      "name": "optimal-objective",
+      "ok": true,
+      "detail": "optimal=396.000000 delivered=396"
+    }
+  ],
+  "objective": 396,
+  "optimalObjective": 396,
+  "seamCount": 128
+}
