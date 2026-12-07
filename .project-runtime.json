@@ -47,6 +47,10 @@
     {
       "workflow_id": "stable",
       "command": "npm run check -- stable"
+    },
+    {
+      "workflow_id": "glyph",
+      "command": "npm run check -- glyph"
     }
   ]
 }

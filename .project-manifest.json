@@ -309,6 +309,81 @@
         "ui/exports.js",
         "ui/raster-io.js"
       ]
+    },
+    {
+      "id": "glyph-model",
+      "paths": [
+        "domain/glyph/model.js",
+        "domain/glyph/png.js"
+      ],
+      "responsibility": "墨格/白格/针网格实例的解析（JSON、ASCII、PNG 按原墨格字号采样）、调色板与成图渲染、PNG 编解码。",
+      "consumers": [
+        "domain/glyph/analyze.js",
+        "domain/glyph/cuts.js",
+        "domain/glyph/solve.js",
+        "domain/glyph/render.js",
+        "tools/glyph-crop.js",
+        "tools/glyph-check.js"
+      ]
+    },
+    {
+      "id": "glyph-analyze",
+      "paths": [
+        "domain/glyph/analyze.js"
+      ],
+      "responsibility": "墨按共边连通为原字、白与针按共边或共角连通为外白/字腔，针身份与归属；裁决落外白、同腔两针、标记腔接触多字三种退单。",
+      "consumers": [
+        "domain/glyph/solve.js",
+        "domain/glyph/verify.js",
+        "domain/glyph/checks.js"
+      ]
+    },
+    {
+      "id": "glyph-cuts",
+      "paths": [
+        "domain/glyph/cuts.js"
+      ],
+      "responsibility": "每刀贯通、邻点偏移至多一格的横竖缝枚举与 Pair-DP 最廉缝；当前图像能量代价、删格压紧与来源索引。",
+      "consumers": [
+        "domain/glyph/solve.js",
+        "domain/glyph/checks.js"
+      ]
+    },
+    {
+      "id": "glyph-verify",
+      "paths": [
+        "domain/glyph/verify.js"
+      ],
+      "responsibility": "只验最终字腔与连通：各字墨格非空且共边连通、异字不粘、针唯一存活且仍属原封闭腔与唯一围墨原字、闭腔同源且原腔不分裂。",
+      "consumers": [
+        "domain/glyph/solve.js",
+        "domain/glyph/checks.js"
+      ]
+    },
+    {
+      "id": "glyph-plan",
+      "paths": [
+        "domain/glyph/solve.js"
+      ],
+      "responsibility": "交错横竖裁序上的字典序优化：先最少删墨，再最小化逐刀当时图像代价；预算化精确 DFS 加交错调度 DP 保底。",
+      "consumers": [
+        "tools/glyph-crop.js",
+        "tools/workflow.js",
+        "domain/glyph/checks.js"
+      ]
+    },
+    {
+      "id": "glyph-report",
+      "paths": [
+        "domain/glyph/render.js",
+        "domain/glyph/checks.js"
+      ],
+      "responsibility": "序列化 answer.json 与逐格原位置/字/腔/外白标签，写出 crop.png 与 trace.png 来源图，并提供内置对拍检查。",
+      "consumers": [
+        "tools/glyph-crop.js",
+        "tools/glyph-check.js",
+        "tools/workflow.js"
+      ]
     }
   ],
   "workflows": [
@@ -489,6 +564,28 @@
       "success": "多次计算可重建同样的删除记录。",
       "failure": "在流程校验中发现相同输入的实际产物与约定的读数或裁决出现偏差。",
       "verification": "npm run check -- stable"
+    },
+    {
+      "id": "glyph",
+      "name": "小字墨格字腔针裁幅",
+      "entry": "tools/glyph-crop.js",
+      "module_ids": [
+        "glyph-model",
+        "glyph-analyze",
+        "glyph-cuts",
+        "glyph-verify",
+        "glyph-plan",
+        "glyph-report"
+      ],
+      "steps": [
+        "按原墨格字号读入墨/白/针网格，墨按共边、白按共边或共角标注原字与字腔。",
+        "裁决落外白、同腔两针、标记腔共边接触多字三类退单。",
+        "在可交错的横竖贯通缝上按先少删墨、再最小化逐刀图像代价求最优裁序。",
+        "只验最终字腔与连通，输出可回查原位置与字、腔、外白的成图与报告。"
+      ],
+      "success": "成品各字墨格非空且共边连通、异字不粘；针保持原身份与原封闭字腔；闭腔同源且原腔不分裂；目标宽高达成且目标值最优。",
+      "failure": "在流程校验中发现裁决、最终字腔/连通或字典序目标与约定不一致。",
+      "verification": "npm run check -- glyph"
     }
   ],
   "complexity": {

@@ -6,6 +6,7 @@ import {protection,stamp} from '../domain/mask.js';
 import {stroke} from '../domain/brush.js';
 import {probe} from '../domain/probe.js';
 import {report} from '../domain/report.js';
+import {runGlyphChecks} from '../domain/glyph/checks.js';
 const blank=()=>({image:raster(7,6),mask:protection(7,6)});
 const both=()=>{const {image,mask}=blank();return {image,mask,result:plan(image,mask,{width:5,height:4})};};
 const checks={
@@ -19,6 +20,7 @@ const checks={
   limits(){const {image,mask}=blank();assert.throws(()=>plan(image,mask,{width:8,height:4}),/目标宽高/);assert.deepEqual(plan(image,mask,{width:7,height:6}).image,image);},
   hidden(){const {image,mask}=blank();for(let y=0;y<6;y++) put(image,3,y,[255,12,150,0]);const result=plan(image,mask,{width:6,height:6});assert.equal(result.records[0].cost,0);},
   stable(){const {image,mask,result}=both();assert.deepEqual(result.origins,plan(image,mask,{width:5,height:4}).origins);assert.equal(new Set(result.origins).size,20);},
+  glyph(){runGlyphChecks();},
 };
 
 const ids=process.argv.length>2?process.argv.slice(2):Object.keys(checks);

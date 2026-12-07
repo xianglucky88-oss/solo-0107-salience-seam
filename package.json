@@ -9,6 +9,8 @@
   "scripts": {
     "build": "node tools/build.js",
     "start": "node tools/serve.js",
-    "check": "node tools/workflow.js"
+    "check": "node tools/workflow.js",
+    "glyph": "node tools/glyph-crop.js",
+    "glyph:check": "node tools/glyph-check.js"
   }
 }
