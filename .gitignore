@@ -70,3 +70,6 @@ Thumbs.db
 .prof/
 *.profraw
 *.profdata
+
+# Narrow-recovery ledger local check output
+.recovery-check/

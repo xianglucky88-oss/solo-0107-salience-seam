@@ -9,6 +9,8 @@
   "scripts": {
     "build": "node tools/build.js",
     "start": "node tools/serve.js",
-    "check": "node tools/workflow.js"
+    "check": "node tools/workflow.js",
+    "recovery:check": "node tools/recovery-check.js",
+    "recovery": "node tools/recovery-cli.js"
   }
 }
