@@ -1,0 +1,11 @@
+{
+  "name": "narrow-final",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test test/narrow.test.js test/brute.test.js",
+    "demo": "node src/cli.js demo"
+  }
+}
