@@ -10,6 +10,7 @@ import {parameters} from './ui/parameters.js';
 import {readback} from './ui/readback.js';
 import {writeMap} from './ui/exports.js';
 import {handle,show} from './ui/notice.js';
+import {bindBayer} from './ui/bayer-io.js';
 const $=id=>document.getElementById(id), form=$('target'), notice=$('notice'), output=$('output');
 let image,mask,result;
 function invalidate(){result=null;paint(output,image);$('readback').replaceChildren();$('save').disabled=$('report').disabled=true;}
@@ -23,4 +24,13 @@ form.onsubmit=handle(notice,event=>{event.preventDefault();result=plan(image,mas
   show(notice,`${result.image.width} × ${result.image.height}，已裁 ${result.records.length} 条${result.blocked?'。保护区挡住了剩余路径。':'。'}`);});
 output.onclick=event=>{if(result)readback($('readback'),result,image,...pixel(event,output));};
 $('save').onclick=()=>saveImage(output,'留形裁幅.png');$('report').onclick=()=>writeMap(image,result);
+bindBayer({
+  loadButton: $('bayer-load'),
+  runButton: $('bayer-run'),
+  saveButton: $('bayer-save'),
+  sourceCanvas: $('bayer-source'),
+  outputCanvas: $('bayer-output'),
+  notice,
+  show,
+});
 load(demo());

@@ -13,6 +13,38 @@
       ]
     },
     {
+      "id": "bayer",
+      "paths": [
+        "domain/bayer.js"
+      ],
+      "responsibility": "提供 Bayer 底片成对竖缝裁窄、相位判定与绿光校样计算。",
+      "consumers": [
+        "domain/bayer-demo.js",
+        "domain/bayer-report.js",
+        "ui/bayer-io.js"
+      ]
+    },
+    {
+      "id": "bayer-demo",
+      "paths": [
+        "domain/bayer-demo.js"
+      ],
+      "responsibility": "提供 Bayer 工单样例：底片码、同尺寸彩色参照、保护、相位与非绿检查点。",
+      "consumers": [
+        "ui/bayer-io.js"
+      ]
+    },
+    {
+      "id": "bayer-report",
+      "paths": [
+        "domain/bayer-report.js"
+      ],
+      "responsibility": "提供 Bayer 实码、相位、原格对应与绿光校样的交付序列化。",
+      "consumers": [
+        "ui/bayer-io.js"
+      ]
+    },
+    {
       "id": "brush",
       "paths": [
         "domain/brush.js"
@@ -203,6 +235,16 @@
         "ui/brush-control.js"
       ],
       "responsibility": "提供 bindBrush 所定义的页面交互或文件交付。",
+      "consumers": [
+        "main.js"
+      ]
+    },
+    {
+      "id": "ui-bayer-io",
+      "paths": [
+        "ui/bayer-io.js"
+      ],
+      "responsibility": "提供 bindBayer 所定义的 Bayer 工单载入、裁幅、绿光稿渲染与交付下载。",
       "consumers": [
         "main.js"
       ]
@@ -489,6 +531,25 @@
       "success": "多次计算可重建同样的删除记录。",
       "failure": "在流程校验中发现相同输入的实际产物与约定的读数或裁决出现偏差。",
       "verification": "npm run check -- stable"
+    },
+    {
+      "id": "bayer",
+      "name": "Bayer 底片裁窄与绿光校样",
+      "entry": "main.js",
+      "module_ids": [
+        "bayer",
+        "bayer-demo",
+        "bayer-report",
+        "ui-bayer-io"
+      ],
+      "steps": [
+        "沿连通成对竖缝同步删相同原格，只减 2、4 或 6 列且留至少两列，每刀前重算参照代价。",
+        "保留码原色滤与成品相位一致，检查点全留，取合法总代价最小者。",
+        "重开绿光稿：绿取本码，检查点显示合规对均值与来源，其他格取成品共边绿均值。"
+      ],
+      "success": "交实码、相位、原格对应与含来源的绿光校样。",
+      "failure": "在流程校验中发现相同输入的实际产物与约定的读数或裁决出现偏差。",
+      "verification": "npm run check:bayer"
     }
   ],
   "complexity": {
